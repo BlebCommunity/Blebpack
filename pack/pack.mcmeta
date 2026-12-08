@@ -1,10 +1,10 @@
 {
   "pack": {
-    "description": "Blebpack? Bog - v1.4.0",
+    "description": "Blebpack? Bog - v1.4.1",
     "pack_format": 34,
-    "supported_formats": [34, 97],
+    "supported_formats": [34, 104],
     "min_format": 34,
-    "max_format": 97
+    "max_format": 104
   },
   "language": {
     "en_bd": {
@@ -38,12 +38,6 @@
         "min_format": 34,
         "max_format": 83,
         "formats": [34, 83]
-      },
-      {
-        "directory": "1_21_2-26_2",
-        "min_format": 42,
-        "max_format": [97, 0],
-        "formats": [42, 97]
       },
       {
         "directory": "1_21_4",
