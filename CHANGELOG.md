@@ -135,3 +135,9 @@
 - Misc housekeeping
 
 - Probably more
+
+
+# v1.4.1
+
+- Updated to 26.4
+- Re-enabled the custom Vishy model now the crash has been fixed by EMF
