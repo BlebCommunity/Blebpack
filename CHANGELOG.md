@@ -141,3 +141,8 @@
 
 - Updated to 26.4
 - Re-enabled the custom Vishy model now the crash has been fixed by EMF
+
+# v1.4.2
+
+- Updated Blebspeak to 26.4
+- Fixed some Blebspeak inconsistencies
